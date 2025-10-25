@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cata de Whisky Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="header">
+    <div class="logo">Whisky<span>Experience</span></div>
+    <nav id="nav">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#whiskys">Selección</a></li>
+        <li><a href="#contacto">Reserva</a></li>
+      </ul>
+    </nav>
+    <div id="menu-btn" class="menu-btn">☰</div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <h1>La Experiencia del Whisky</h1>
+      <p>Con la vista, exploraremos los tonos ámbar y caoba, que nos susurran historias de años de envejecimiento en barricas tostadas. Con el olfato, desvelaremos capas de aromas: desde el humo de turba de Islay hasta las notas dulces y especiadas de roble de Jerez. Y finalmente, con el paladar, sentiremos la textura sedosa, la calidez envolvente y la rica fusión de sabores inigualables que perduran en el finish.</p>
+      <button id="descubrir-btn" class="btn-lujo">Descubrir</button>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section id="whiskys" class="catalogo fade-in">
+    <h2>Nuestra Selección</h2>
+    <div class="grid">
+      <div class="whisky card" data-info="Glenfiddich 18: notas de caramelo, roble y vainilla.">
+        <img src="lj.jpg" alt="Glenfiddich 18">
+        <h3>Glenfiddich 18</h3>
+        <p>Un whisky escocés de Speyside madurado en barricas de jerez y bourbon. Suave, equilibrado y con un final cálido.</p>
+      </div>
+      <div class="whisky card" data-info="Laphroaig 10: ahumado, intenso, con toques de turba.">
+        <img src="lk.webp" alt="Laphroaig 10">
+        <h3>Laphro
+         <p>Procedente de Islay, este whisky destaca por su carácter fuertemente ahumado, notas medicinales y un sabor persistente.</p>  
+      </div>
+      <div class="whisky card" data-info="Macallan 12: miel, especias y un acabado aterciopelado.">
+        <img src="mc.jpg" alt="Macallan 12">
+        <h3>Macallan 12</h3>
+         <p>Famoso por su elegancia y profundidad. Destila notas de miel, frutos secos y roble europeo con un toque cremoso.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto fade-in">
+    <h2>Reserva tu Cata</h2>
+    <p>Completa tus datos para vivir una noche inolvidable.</p>
+    <form id="reserva-form">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="date" required>
+      <button type="submit" class="btn-lujo">Reservar</button>
+    </form>
+    <p id="mensaje" class="mensaje"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Whisky Experience — Tradición, Pasión y Elegancia 🥃</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="cerrar-modal">&times;</span>
+      <p id="info-whisky"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
